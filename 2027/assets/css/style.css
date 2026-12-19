@@ -1644,24 +1644,12 @@ h1, h2, h3, h4, h5, h6 {
 
 
 
-/* Show full menu on mobile */
+/* Mobile menu: use the hamburger toggle (ICSP 2027) */
 @media (max-width: 991px) {
-
-  #navbar ul {
-    display: flex !important;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
-  .mobile-nav-toggle {
-    display: none !important;
-  }
-
-  #navbar li {
-    padding: 5px 8px;
-  }
-
+  #header { padding: 0 16px; }
+  .mobile-nav-toggle { color: #0e1b4d; margin-left: 12px; }
+  .navbar-mobile .mobile-nav-toggle { color: #fff; }
+  .navbar-mobile ul { top: 60px; }
 }
 
 
