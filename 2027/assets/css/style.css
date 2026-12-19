@@ -11,7 +11,7 @@
 body {
   background: #fff;
   color: #2f3138;
-  font-family: "Open Sans", sans-serif;
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
   padding-top: 65px;   /* ADD THIS LINE */
 }
 
@@ -36,7 +36,7 @@ p {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: "Raleway", sans-serif;
+  font-family: "Poppins", "Segoe UI", Roboto, Arial, sans-serif;
   font-weight: 400;
   margin: 0 0 20px 0;
   padding: 0;
@@ -159,7 +159,7 @@ h1, h2, h3, h4, h5, h6 {
 #header #logo h1 {
   font-size: 30px;
   margin: 0;
-  font-family: "Raleway", sans-serif;
+  font-family: "Poppins", "Segoe UI", Roboto, Arial, sans-serif;
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -268,7 +268,7 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center;
   justify-content: space-between;
   color: rgba(253, 253, 253, 0.8);
-  font-family: "Raleway", sans-serif;
+  font-family: "Poppins", "Segoe UI", Roboto, Arial, sans-serif;
   font-weight: 600;
   font-size: 14px;
   white-space: nowrap;
@@ -477,7 +477,7 @@ h1, h2, h3, h4, h5, h6 {
   color: #ffffff;
   text-align: center;
   padding: 10px 0;
-  font-family: Arial, sans-serif;
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
   font-weight: 600;
   letter-spacing: 1px;
 }
@@ -530,7 +530,7 @@ h1, h2, h3, h4, h5, h6 {
 /* Heading Style */
 #hero h1 {
   color: #fffffffe;
-  font-family: "Raleway", sans-serif;
+  font-family: "Poppins", "Segoe UI", Roboto, Arial, sans-serif;
   font-size: 30px;
   font-weight: 500;
   line-height: 1.5;
@@ -603,7 +603,7 @@ h1, h2, h3, h4, h5, h6 {
   padding: 10px 0;
   font-weight: 600;
   border-top: 1.5px solid #f80505;
-  font-family: "Raleway", sans-serif;
+  font-family: "Poppins", "Segoe UI", Roboto, Arial, sans-serif;
   position: relative;
   z-index: 5;
 }
@@ -1490,7 +1490,7 @@ h1, h2, h3, h4, h5, h6 {
   margin: 0 0 20px 0;
   padding: 2px 0 2px 0;
   line-height: 1;
-  font-family: "Raleway", sans-serif;
+  font-family: "Poppins", "Segoe UI", Roboto, Arial, sans-serif;
   font-weight: 700;
   color: #fff;
 }
@@ -1504,7 +1504,7 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 14px;
   line-height: 24px;
   margin-bottom: 0;
-  font-family: "Raleway", sans-serif;
+  font-family: "Poppins", "Segoe UI", Roboto, Arial, sans-serif;
   color: #fff;
 }
 
@@ -1663,3 +1663,16 @@ h1, h2, h3, h4, h5, h6 {
   }
 
 }
+
+
+/* ===== Typography refresh (ICSP 2027) ===== */
+body { line-height: 1.65; font-size: 15.5px; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4, h5, h6 { letter-spacing: -0.01em; }
+.section-header h2 { font-weight: 700; letter-spacing: 0.02em; }
+.card-body h3 { font-size: 1.35rem; font-weight: 600; }
+.navbar a, .navbar a:focus { font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif; font-weight: 500; }
+.hero-main { font-weight: 800; letter-spacing: 0.01em; }
+#hero h1 { font-weight: 500; }
+.buy-tickets { font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif; font-weight: 600; }
+.section-header::before { left: 50%; transform: translateX(-50%); max-width: 90%; }
+@media (max-width: 600px) { .section-header h2 { font-size: 28px; } }
