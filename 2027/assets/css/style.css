@@ -1644,8 +1644,11 @@ h1, h2, h3, h4, h5, h6 {
 
 
 
-/* Mobile menu: use the hamburger toggle (ICSP 2027) */
-@media (max-width: 991px) {
+/* Mobile/tablet/small laptop menu: use the hamburger toggle (ICSP 2027) */
+@media (max-width: 1199px) {
+  .mobile-nav-toggle { display: block; }
+  .navbar ul { display: none; }
+  .navbar-mobile ul { display: block; }
   #header { padding: 0 16px; }
   .mobile-nav-toggle { color: #0e1b4d; margin-left: 12px; }
   .navbar-mobile .mobile-nav-toggle { color: #fff; }
@@ -1664,3 +1667,11 @@ h1, h2, h3, h4, h5, h6 { letter-spacing: -0.01em; }
 .buy-tickets { font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif; font-weight: 600; }
 .section-header::before { left: 50%; transform: translateX(-50%); max-width: 90%; }
 @media (max-width: 600px) { .section-header h2 { font-size: 28px; } }
+
+/* Compact menu on laptop screens (ICSP 2027) */
+@media (min-width: 1200px) and (max-width: 1399px) {
+  #header { padding: 0 20px; }
+  .navbar > ul > li { padding: 10px 0 10px 7px; }
+  .navbar a, .navbar a:focus { font-size: 13px; }
+  .buy-tickets { margin-left: 10px; padding: 7px 16px; }
+}
